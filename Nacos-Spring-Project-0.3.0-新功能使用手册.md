@@ -4,10 +4,10 @@
 
 目前支持的配置文件类型：`properties`、`yaml`、`json`、`xml`
 
-> @NacosPropertySource 设置配置文件类型，通过设置`type`参数（参数类型为`String`）
+> @NacosPropertySource 设置配置文件类型，通过设置`type`参数（参数类型为`ConfigType`枚举类）
 
 ```java
-@NacosPropertySource(dataId = {data-id}, autoRefreshed = true, type = "yaml")
+@NacosPropertySource(dataId = {data-id}, autoRefreshed = true, type = ConfigType.YAML)
 ```
 
 其余配置文件参考代码
